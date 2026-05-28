@@ -1,0 +1,26 @@
+{
+  "skill_name": "product-os",
+  "evals": [
+    {
+      "id": 1,
+      "name": "lightweight-tactical-microdecision",
+      "prompt": "quick gut check — i'm building a temperature logging form for vaccine fridges, used by clinic staff on cheap android phones in low-bandwidth settings. when they save a draft and come back to the form later, should i show 'draft saved' as (a) a green dot on the back arrow in the nav, (b) a yellow banner at the top of the form, or (c) just don't show anything since the data being there is its own signal? been going back and forth on this for 20 minutes, just tell me what to do",
+      "expected_output": "Lightweight Execution Mode output: exactly four bullets — biggest opportunity, biggest risk, simplest next move, what NOT to overthink. Should pick one of the three options and defend it briefly. Should NOT spawn into a full audit. Should not run all 16 phases. Should detect domain as healthcare/internal-tool. Should end with a clear directive, not 'it depends'.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "standard-flow-review-fintech",
+      "prompt": "i'm reviewing a new feature for a B2B invoice-financing fintech (we lend money against unpaid invoices to small businesses). the PM wants to add an 'instant decision' flow where after a business uploads an invoice, we approve or deny financing in under 30 seconds using an automated model. current flow takes 2-3 days with a human underwriter. PM's pitch is faster = more conversion. proposed UX: business uploads invoice → loading spinner 'analyzing...' for 20-25 sec → either green 'Approved! $X available' or red 'Unable to approve at this time'. denials get no reason. approvals can be drawn down immediately. give me a real product review — what am i missing, what's at risk, should we ship this?",
+      "expected_output": "Standard Mode output: domain inferred (Fintech), one-line read, what's working, prioritized P0/P1/P2 risks with fixes, strategic note, recommendation (ship/fix-then-ship/rethink/kill). Should catch the major issues: denial without reason is regulatory + trust risk; 20-25 sec is dead time with no progress signal; no fallback to human underwriter for edge cases; 'unable to approve at this time' is bad copy. Should preserve momentum where things are working. Should end with a concrete decision.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "defense-mode-design-crit-prep",
+      "prompt": "i have a design critique tomorrow with two senior designers and the head of product. i'm presenting a redesigned onboarding for our productivity app (think notion-ish — note-taking + light task management). the new onboarding is a single screen: a sample workspace pre-populated with a welcome note and three example tasks, with subtle inline tooltips that only appear when you hover the relevant element. no sign-up gate, no 5-step wizard, no video. i killed the old wizard because activation dropped after step 2 and i think the wizard was the problem. help me prep — what's the toughest thing they're going to hit me with and how do i answer?",
+      "expected_output": "Defense Mode output: 5-8 attack/defense Q&A pairs. Attacks should be sharp and realistic (e.g., 'how do you know it was the wizard and not the product itself?', 'discoverability of tooltips is a known UX failure mode — why hover?', 'sample data feels gimmicky to power users — what about them?'). Defenses should be honest, 1-3 sentences, with the kernel of truth acknowledged where the attack lands. Should close with: top 2 attacks most likely to come up, one concession worth pre-empting, the conviction line. Should NOT just be generic criticism — must be in Q&A defense format.",
+      "files": []
+    }
+  ]
+}
